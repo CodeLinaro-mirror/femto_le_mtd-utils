@@ -1,6 +1,7 @@
 
 #define _XOPEN_SOURCE 500
 #define _USE_MISC
+#define _GNU_SOURCE
 
 #include <errno.h>  	
 #include <error.h> 	
